@@ -1,0 +1,20 @@
+schema_version: 1
+project:
+  id: "66666666-6666-4666-8666-666666666666"
+  name: Sumber Tidak Tepercaya
+  slug: sumber-tidak-tepercaya
+  language: id
+  created_at: "2026-12-07T00:00:00Z"
+settings:
+  require_material_approval: true
+  allow_external_sources: false
+  qc_target: local
+sources:
+  - id: SRC-001
+    path: inputs/brief.md
+    kind: requirement
+    classification: internal
+security:
+  secret_provider: os-keyring
+  production_access: denied
+  allowed_environments: [local, development]

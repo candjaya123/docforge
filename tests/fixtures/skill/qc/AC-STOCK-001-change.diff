@@ -1,0 +1,8 @@
+--- PRD-before.md
++++ PRD-after.md
+@@
+-revision: 1
++revision: 2
+@@
+-- AC-STOCK-001: Penyesuaian dengan jumlah bukan nol dan alasan tersimpan serta mengubah saldo barang sebesar jumlah itu.
++- AC-STOCK-001: Penyesuaian dengan jumlah bukan nol dan alasan tersimpan, mengubah saldo barang sebesar jumlah itu, serta menampilkan actor pencatat.

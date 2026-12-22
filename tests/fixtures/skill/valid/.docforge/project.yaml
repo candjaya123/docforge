@@ -1,0 +1,20 @@
+schema_version: 1
+project:
+  id: "11111111-1111-4111-8111-111111111111"
+  name: Inventori Satu Gudang
+  slug: inventori-satu-gudang
+  language: id
+  created_at: "2026-12-07T00:00:00Z"
+settings:
+  require_material_approval: true
+  allow_external_sources: false
+  qc_target: staging
+sources:
+  - id: SRC-001
+    path: inputs/brief.md
+    kind: requirement
+    classification: internal
+security:
+  secret_provider: os-keyring
+  production_access: denied
+  allowed_environments: [local, development, staging]

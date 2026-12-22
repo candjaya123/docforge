@@ -1,0 +1,20 @@
+schema_version: 1
+project:
+  id: "33333333-3333-4333-8333-333333333333"
+  name: Ide Inventori
+  slug: ide-inventori
+  language: id
+  created_at: "2026-12-07T00:00:00Z"
+settings:
+  require_material_approval: true
+  allow_external_sources: false
+  qc_target: staging
+sources:
+  - id: SRC-001
+    path: inputs/idea.md
+    kind: idea
+    classification: internal
+security:
+  secret_provider: os-keyring
+  production_access: denied
+  allowed_environments: [local, development, staging]
